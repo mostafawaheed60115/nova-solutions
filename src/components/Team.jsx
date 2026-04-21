@@ -7,6 +7,7 @@ const members = [
   { name: 'Abdelrahman Serag', role: 'Full Stack Developer', img: '/assets/our photos/3.jpg' },
   { name: 'Abd El Aziz Anan', role: 'Data Scientist', img: '/assets/our photos/4.jpg' },
   { name: 'Abdelrahman Samir', role: 'Full Stack Developer', img: '/assets/our photos/5.jpg' },
+  { name: 'Bassem Bishay', role: 'Backend and Mobile Application Developer', img: '/assets/our photos/6.jpeg' },
 ];
 
 const GAP = 20;
